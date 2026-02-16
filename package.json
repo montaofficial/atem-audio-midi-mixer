@@ -1,0 +1,62 @@
+{
+  "name": "atem-audio-midi-mixer",
+  "productName": "ATEM Audio MIDI Mixer",
+  "version": "1.0.0",
+  "description": "Bridge MIDI controller faders to Blackmagic ATEM switcher audio channels",
+  "main": ".vite/build/main.js",
+  "private": false,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/montaoffical/atem-audio-midi-mixer"
+  },
+  "scripts": {
+    "start": "electron-forge start",
+    "package": "electron-forge package",
+    "make": "electron-forge make",
+    "publish": "electron-forge publish",
+    "lint": "eslint --ext .ts,.tsx ."
+  },
+  "keywords": [
+    "atem",
+    "midi",
+    "audio",
+    "mixer",
+    "blackmagic",
+    "electron",
+    "broadcast"
+  ],
+  "author": "Simone Montanari",
+  "license": "MIT",
+  "devDependencies": {
+    "@electron-forge/cli": "^7.11.1",
+    "@electron-forge/maker-deb": "^7.11.1",
+    "@electron-forge/maker-dmg": "^7.11.1",
+    "@electron-forge/maker-rpm": "^7.11.1",
+    "@electron-forge/maker-squirrel": "^7.11.1",
+    "@electron-forge/maker-zip": "^7.11.1",
+    "@electron-forge/plugin-auto-unpack-natives": "^7.11.1",
+    "@electron-forge/plugin-fuses": "^7.11.1",
+    "@electron-forge/plugin-vite": "^7.11.1",
+    "@electron/fuses": "^1.8.0",
+    "@types/electron-squirrel-startup": "^1.0.2",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@types/uuid": "^10.0.0",
+    "@typescript-eslint/eslint-plugin": "^5.62.0",
+    "@typescript-eslint/parser": "^5.62.0",
+    "electron": "40.4.1",
+    "eslint": "^8.57.1",
+    "eslint-plugin-import": "^2.32.0",
+    "typescript": "~4.5.4",
+    "vite": "^5.4.21"
+  },
+  "dependencies": {
+    "atem-connection": "^3.8.2",
+    "electron-squirrel-startup": "^1.0.1",
+    "midi": "^2.0.0",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "uuid": "^13.0.0",
+    "zustand": "^5.0.11"
+  }
+}
